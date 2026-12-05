@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNEB Candidate Help Desk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="helpdesk.html">Help Desk</a></li>
+        <li><a href="malpractice.html">Examination Rules</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>Candidate and Parent Help Desk</h2>
+      <p>Complete the form below. This is a front-end demonstration; it does not send or store enquiries until connected to a secure form-processing service.</p>
+      <form action="#" method="post">
+        <label for="fullname">Full name *</label>
+        <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+
+        <label for="email">Email address *</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="telephone">Telephone number *</label>
+        <input type="tel" id="telephone" name="telephone" autocomplete="tel" required>
+
+        <label for="index">UACE index number *</label>
+        <!-- Pattern used: three digits, a slash, then four digits; e.g. 123/4567. Replace if UNEB specifies another format. -->
+        <input type="text" id="index" name="index" pattern="[0-9]{3}/[0-9]{4}" placeholder="123/4567" title="Enter three digits, a slash and four digits, for example 123/4567." required>
+
+        <label for="district">District *</label>
+        <select id="district" name="district" required>
+          <option value="">Select your district</option>
+          <option>Kampala</option><option>Gulu</option><option>Mbarara</option>
+          <option>Jinja</option><option>Lira</option><option>Mbale</option>
+        </select>
+
+        <fieldset>
+          <legend>I am contacting UNEB as *</legend>
+          <label class="inline"><input type="radio" name="person" value="Candidate" required> Candidate</label>
+          <label class="inline"><input type="radio" name="person" value="Parent"> Parent</label>
+          <label class="inline"><input type="radio" name="person" value="School"> School</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Topic of enquiry (select at least one)</legend>
+          <label class="inline"><input type="checkbox" name="topic" value="Timetable"> Timetable</label>
+          <label class="inline"><input type="checkbox" name="topic" value="Examination rules"> Examination rules</label>
+          <label class="inline"><input type="checkbox" name="topic" value="Results"> Results</label>
+          <label class="inline"><input type="checkbox" name="topic" value="Malpractice"> Reporting malpractice</label>
+          <label class="inline"><input type="checkbox" name="topic" value="Other"> Other</label>
+        </fieldset>
+
+        <label for="message">Your message *</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+        <button type="submit">Submit enquiry</button>
+      </form>
+      <p><a class="button-link" href="https://uneb.ac.ug" target="_blank" rel="noopener noreferrer">UNEB SITE</a></p>
+    </section>
+  </main>
+  <footer class="site-footer"><p>&copy; 2026 Candidate Support Portal. Educational prototype.</p></footer>
+</body>
+</html>
